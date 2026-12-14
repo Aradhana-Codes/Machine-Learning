@@ -4,7 +4,7 @@ This repository contains the implementation of various Machine Learning algorith
 
 ## Learning Reference
 
-The implementations in this repository are developed as part of my Machine Learning learning journey, following concepts and tutorials from **CampusX**. Some implementations are based on or inspired by the code demonstrated in their tutorials.
+The implementations in this repository are developed as part of my Machine Learning journey, following concepts and tutorials from **CampusX**. Implementations are based on or inspired by the code demonstrated in their tutorials.
 
 I have recreated and practiced these implementations on my own environment to understand the underlying concepts and workflow.
 
